@@ -1,0 +1,115 @@
+!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Saad Ubaid - Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <nav>
+            <h2>Saad Ubaid</h2>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <img src="profile.jpg" alt="Saad Ubaid" class="profile-pic">
+            <h1>Hi, I'm Saad Ubaid</h1>
+            <p>Web Developer & Data Scientist</p>
+            <a href="#contact" class="btn">Contact Me</a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <h2>About Me</h2>
+        <div class="about-content">
+            <div class="about-text">
+                <p>I'm a passionate web developer and data scientist from Haripur, Pakistan. I love creating websites and solving problems with data.</p>
+            </div>
+            <div class="skills">
+                <h3>Skills</h3>
+                <div class="skill-list">
+                    <span class="skill">Python</span>
+                    <span class="skill">C++</span>
+                    <span class="skill">C</span>
+                    <span class="skill">HTML</span>
+                    <span class="skill">CSS</span>
+                    <span class="skill">PostgreSQL</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <h2>My Projects</h2>
+        <div class="project-grid">
+            <div class="project-card">
+                <div class="project-icon">🏫</div>
+                <h3>School Management System</h3>
+                <p>Complete school management with student records and grade tracking.</p>
+            </div>
+            <div class="project-card">
+                <div class="project-icon">📋</div>
+                <h3>Task Management App</h3>
+                <p>Simple and efficient task manager with deadline tracking.</p>
+            </div>
+            <div class="project-card">
+                <div class="project-icon">🕌</div>
+                <h3>Islamic Education Website</h3>
+                <p>Educational platform for Islamic studies and learning resources.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <h2>Contact Me</h2>
+        <div class="contact-info">
+            <div class="contact-item">
+                <span class="icon">📧</span>
+                <p class="link"><a href="mailto:saadubaid47@gmail.com">saadubaid47@gmail.com</p></a>
+            </div>
+            <div class="contact-item">
+                <span class="icon">📱</span>
+                <p>+923219828393</p>
+            </div>
+            <div class="contact-item">
+                <span class="icon">📍</span>
+                <p>Haripur, Pakistan</p>
+            </div>
+            <div class="contact-item">
+                <span class="icon">📸</span>
+                <p class="link"><a href="https://www.instagram.com/saad_u_1?igsh=dGZ0ZGs2cmxod3dq/" target="_blank">Instagram Profile</a></p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2024 Saad Ubaid. Made with ❤️</p>
+    </footer>
+
+    <script>
+        // Smooth scrolling
+        document.querySelectorAll('a[href^="#"]').forEach(link => {
+            link.addEventListener('click', function(e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>

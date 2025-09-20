@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Happy Birthday — Meri Jaan</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page">
+    <header class="header">
+      <h1>Happy Birthday — <span class="shine">Meri Jaan</span> 🎂</h1>
+      <p class="sub">Aaj ka din sirf apka hai — muhabbat bhara surprise!</p>
+    </header>
+
+    <main class="card">
+      <div class="left">
+        <!-- Cake SVG -->
+        <div class="cake" aria-hidden="true">
+          <div class="candles">
+            <span class="candle c1"></span>
+            <span class="candle c2"></span>
+            <span class="candle c3"></span>
+          </div>
+          <svg viewBox="0 0 200 140" class="cake-svg" xmlns="http://www.w3.org/2000/svg" role="img">
+            <!-- cake layers -->
+            <rect x="30" y="40" width="140" height="30" rx="8" class="layer top" />
+            <rect x="20" y="70" width="160" height="40" rx="10" class="layer mid" />
+            <rect x="10" y="110" width="180" height="20" rx="10" class="layer base" />
+            <!-- icing drips -->
+            <path d="M30 45 Q50 30 70 45 T110 45 T150 45" class="icing" />
+          </svg>
+        </div>
+
+        <!-- hearts/confetti -->
+        <div class="hearts" aria-hidden="true">
+          <span>❤</span><span>❤</span><span>❤</span><span>❤</span><span>❤</span>
+        </div>
+      </div>
+
+      <div class="right">
+        <!-- Photo placeholder: replace src with wife's photo path -->
+        <div class="photo-wrap">
+          <img src="wife-photo.jpg" alt="Meri Jaan" class="photo" />
+          <div class="photo-label">Meri Jaan ❤️</div>
+        </div>
+
+        <!-- CSS-only toggle to open gift/ message -->
+        <label class="gift">
+          <input type="checkbox" class="gift-checkbox" />
+          <span class="gift-btn">Open Gift 🎁</span>
+
+          <div class="gift-content">
+            <h2>For my love 💖</h2>
+            <p>Har saal apka saath guzarna meri zindagi ka sabse khoobsurat hisa hai. Ap ho to har din birthday jaisa lagta hai. I love you — forever and ever.</p>
+            <p class="from">— From: <strong>Apki <em>Jaan</em></strong></p>
+          </div>
+        </label>
+
+        <!-- small sweet note -->
+        <div class="note">
+          <p>Yeh din apka liye bahut khaas hai, jaise ap meri zindagi mein ho. Har pal khushiyon se bhara ho,
+      </div>
+    </main>
+
+    <footer class="footer">
+      <p>I love You Soo Much! 😍</p>
+    </footer>
+  </div>
+</body>
+</html>
